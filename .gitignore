@@ -1,15 +1,32 @@
-# Secrets and local config
+# Dependencies
+node_modules/
+
+# Environment variables
 .env
 .env.*
+!.env.example
 
-# Dependencies and build output
-node_modules/
+# Prisma
+/src/generated/prisma/
+/node_modules/.prisma/
+/prisma/*.db
+/prisma/*.db-journal
+
+# Build files
 dist/
-*.log
+build/
 
-# OS files
+# Logs
+*.log
+npm-debug.log*
+
+# TypeScript
+*.tsbuildinfo
+
+# IDE
+.vscode/
+.idea/
+
+# OS
 .DS_Store
 Thumbs.db
-
-# Exceptions (keep one file)
-!important.log
